@@ -1,142 +1,86 @@
-# Gerenciador de Tarefas — React
+**Português** · [English](README.en.md)
 
-Aplicação web de gerenciamento de tarefas desenvolvida com **React, JavaScript e Tailwind CSS**, com o objetivo de praticar conceitos fundamentais do desenvolvimento Front-End.
+# Gerenciador de Tarefas
 
-O projeto foi desenvolvido como parte dos meus estudos em React, acompanhando as aulas do **Felipe Rocha**, com foco na construção de componentes reutilizáveis, gerenciamento de estados, manipulação de eventos e persistência de dados.
+Aplicação web para organizar tarefas, feita com **React** e **Tailwind CSS**. As tarefas ficam salvas no navegador e continuam lá depois de recarregar a página.
+
+Projeto de estudo, desenvolvido acompanhando uma aula de **Felipe Rocha**.
 
 ## Funcionalidades
 
-- Adicionar tarefas com título e descrição.
-- Marcar e desmarcar tarefas como concluídas.
-- Excluir tarefas.
-- Visualizar os detalhes de cada tarefa.
-- Navegar entre páginas utilizando React Router.
-- Armazenar tarefas no `localStorage`.
-- Preservar os dados após atualizar a página.
-- Interface estilizada com Tailwind CSS.
+- Adicionar tarefas com título e descrição (os dois são obrigatórios)
+- Marcar e desmarcar como concluída
+- Excluir tarefas
+- Abrir uma página com os detalhes de cada tarefa
+- Salvar tudo no `localStorage`, sem banco de dados nem back-end
 
-## Tecnologias utilizadas
+## Tecnologias
 
-| Tecnologia       | Finalidade                        |
-| ---------------- | --------------------------------- |
-| React            | Construção da interface           |
-| JavaScript       | Lógica da aplicação               |
-| Vite             | Ambiente de desenvolvimento       |
-| Tailwind CSS     | Estilização                       |
-| React Router DOM | Navegação entre páginas           |
-| Lucide React     | Biblioteca de ícones              |
-| UUID             | Geração de identificadores únicos |
-| LocalStorage     | Persistência local das tarefas    |
+| Tecnologia | Para que serve no projeto |
+| --- | --- |
+| React 18 | Interface em componentes |
+| React Router | Navegação entre a lista e os detalhes |
+| Tailwind CSS | Estilização |
+| Vite | Servidor de desenvolvimento e build |
+| Lucide React | Ícones |
+| UUID | Identificador único de cada tarefa |
 
-## Estrutura do projeto
+## Como executar
 
-```text
-curso-de-react/
-├── public/
-├── src/
-│   ├── assets/
-│   ├── components/
-│   │   ├── AddTask.jsx
-│   │   ├── Button.jsx
-│   │   ├── Input.jsx
-│   │   ├── Tasks.jsx
-│   │   └── Title.jsx
-│   ├── pages/
-│   │   └── TaskPage.jsx
-│   ├── App.jsx
-│   ├── index.css
-│   └── main.jsx
-├── index.html
-├── package.json
-├── tailwind.config.js
-├── postcss.config.js
-├── vite.config.js
-└── README.md
-```
-
-## Como executar o projeto
-
-**Pré-requisitos:** Node.js e npm instalados.
-
-### 1. Clone o repositório
+Você precisa do Node.js 18 ou superior.
 
 ```bash
-git clone https://github.com/Eubastosdev/gerenciador_de_tarefas.git
-```
-
-### 2. Acesse a pasta
-
-```bash
-cd curso-de-react
-```
-
-### 3. Instale as dependências
-
-```bash
+git clone https://github.com/eubastosdev/gerenciador_de_tarefas.git
+cd gerenciador_de_tarefas
 npm install
-```
-
-### 4. Inicie o servidor de desenvolvimento
-
-```bash
 npm run dev
 ```
 
-Abra o endereço exibido no terminal, normalmente:
+Abra o endereço mostrado no terminal, normalmente `http://localhost:5173`.
+
+| Comando | O que faz |
+| --- | --- |
+| `npm run dev` | Inicia o servidor de desenvolvimento |
+| `npm run build` | Gera a versão de produção em `dist/` |
+| `npm run preview` | Mostra localmente a versão de produção |
+| `npm run lint` | Verifica o código com ESLint |
+
+## Estrutura
 
 ```text
-http://localhost:5173/
+src/
+├── main.jsx             Rotas da aplicação
+├── App.jsx              Estado das tarefas e gravação no localStorage
+├── components/
+│   ├── AddTask.jsx      Formulário de nova tarefa
+│   ├── Tasks.jsx        Lista de tarefas
+│   ├── Button.jsx
+│   ├── Input.jsx
+│   └── Title.jsx
+└── pages/
+    └── TaskPage.jsx     Detalhes da tarefa
 ```
 
-## Conceitos praticados
+## O que pratiquei
 
-Durante o desenvolvimento, foram aplicados os seguintes conceitos:
+- Componentes reutilizáveis e `props`
+- Estado com `useState` e efeitos com `useEffect`
+- Atualização imutável de listas com `map`, `filter` e spread
+- Renderização condicional
+- Navegação com `useNavigate` e leitura da URL com `useSearchParams`
+- Persistência com `localStorage`
 
-- Componentização e reutilização de componentes.
-- Passagem de propriedades (`props`).
-- Gerenciamento de estado com `useState`.
-- Efeitos colaterais com `useEffect`.
-- Renderização de listas com `map()`.
-- Manipulação de arrays com `filter()`.
-- Renderização condicional.
-- Eventos `onClick` e `onChange`.
-- Desestruturação de objetos.
-- Spread operator (`...`).
-- Navegação com React Router.
-- Armazenamento de dados com `localStorage`.
+## Próximos passos
 
-## Armazenamento de dados
+- [ ] Editar uma tarefa existente
+- [ ] Filtrar por pendentes e concluídas
+- [ ] Adaptar a largura fixa de 500 px a telas pequenas
+- [ ] Escrever testes dos componentes
 
-O projeto utiliza a API `localStorage` do navegador para armazenar as tarefas localmente.
+## Créditos
 
-As informações são convertidas para JSON antes do armazenamento e recuperadas quando a aplicação é iniciada.
-
-Não é necessário configurar um banco de dados ou uma API externa.
-
-## Objetivo do projeto
-
-Este projeto foi desenvolvido com finalidade educacional, buscando consolidar conhecimentos de React e JavaScript por meio de uma aplicação prática.
-
-O desenvolvimento contribui para o aprendizado de organização de componentes, gerenciamento de estados, navegação e persistência de informações.
-
-## Créditos e agradecimentos
-
-**Felipe Rocha — Professor e criador do conteúdo educacional**
-
-Este projeto foi desenvolvido acompanhando uma aula/tutorial ministrado por **Felipe Rocha**, que apresentou a implementação do gerenciador de tarefas e os conceitos utilizados durante o desenvolvimento.
-
-Os créditos pela proposta didática, pela estrutura original e pelos ensinamentos apresentados pertencem ao autor do conteúdo.
-
-Agradeço ao Felipe Rocha por compartilhar seus conhecimentos e contribuir para a formação de novos desenvolvedores.
+A proposta e a estrutura original são de **Felipe Rocha**, que conduziu a aula usada como base.
 
 ## Autor
 
-**Luiz Bastos**
-
-Estudante de Análise e Desenvolvimento de Sistemas, com foco em desenvolvimento Full Stack.
-
-GitHub: [Eubastosdev](https://github.com/Eubastosdev)
-
----
-
-**Nota:** Projeto desenvolvido para fins de estudo e aprendizado, baseado no conteúdo educacional de Felipe Rocha.s
+**Luiz** · [GitHub](https://github.com/eubastosdev) · [LinkedIn](https://www.linkedin.com/in/luiz-pereira-3803a4335)
