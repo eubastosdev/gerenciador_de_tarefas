@@ -27,7 +27,7 @@ This is a study project, built while following a class by **Felipe Rocha**.
 
 ## Getting started
 
-You need Node.js 18 or later.
+You need Node.js 20 or later.
 
 ```bash
 git clone https://github.com/eubastosdev/gerenciador_de_tarefas.git
@@ -74,7 +74,6 @@ src/
 
 - [ ] Edit an existing task
 - [ ] Filter by pending and completed
-- [ ] Adapt the fixed 500 px width to small screens
 - [ ] Write component tests
 
 ## Credits

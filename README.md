@@ -27,7 +27,7 @@ Projeto de estudo, desenvolvido acompanhando uma aula de **Felipe Rocha**.
 
 ## Como executar
 
-Você precisa do Node.js 18 ou superior.
+Você precisa do Node.js 20 ou superior.
 
 ```bash
 git clone https://github.com/eubastosdev/gerenciador_de_tarefas.git
@@ -74,7 +74,6 @@ src/
 
 - [ ] Editar uma tarefa existente
 - [ ] Filtrar por pendentes e concluídas
-- [ ] Adaptar a largura fixa de 500 px a telas pequenas
 - [ ] Escrever testes dos componentes
 
 ## Créditos
